@@ -131,3 +131,7 @@ Call `exports.kd_mapanim:SetDisabled(true)` from that script while the emote or 
 <div align="center">
 <sub>Made with ☕ by <a href="https://komadev.dk">Koma Development</a></sub>
 </div>
+
+## What's new in 1.0.1
+
+- Built-in update check: the server console and admins are told when a new version is out
